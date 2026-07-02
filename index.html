@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surat Penawaran Resmi</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333333;
+            background-color: #f4f6f9;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+        /* Kop Surat */
+        .kop-surat {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 3px double #1e3a8a;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        .logo-placeholder {
+            width: 80px;
+            height: 80px;
+            background: #1e3a8a;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            border-radius: 8px;
+            font-size: 14px;
+            text-align: center;
+        }
+        .info-perusahaan {
+            text-align: right;
+        }
+        .info-perusahaan h2 {
+            margin: 0 0 5px 0;
+            color: #1e3a8a;
+            font-size: 24px;
+        }
+        .info-perusahaan p {
+            margin: 2px 0;
+            font-size: 13px;
+            color: #666;
+        }
+        /* Detail Surat */
+        .detail-surat {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 25px;
+            font-size: 14px;
+        }
+        .Nomor-tanggal p, .tujuan p {
+            margin: 4px 0;
+        }
+        .tujuan strong {
+            font-size: 16px;
+            color: #1e3a8a;
+        }
+        /* Isi Surat */
+        .isi-surat h3 {
+            color: #1e3a8a;
+            border-left: 4px solid #1e3a8a;
+            padding-left: 10px;
+            margin-top: 25px;
+        }
+        /* Tabel Produk */
+        .tabel-produk {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 14px;
+        }
+        .tabel-produk th {
+            background-color: #1e3a8a;
+            color: #ffffff;
+            text-align: left;
+            padding: 12px;
+        }
+        .tabel-produk td {
+            padding: 12px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        .tabel-produk tr:nth-child(even) {
+            background-color: #f8fafc;
+        }
+        /* Call to Action Button */
+        .cta-container {
+            text-align: center;
+            margin: 35px 0;
+        }
+        .btn-konfirmasi {
+            background-color: #10b981;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: background 0.3s ease;
+            display: inline-block;
+        }
+        .btn-konfirmasi:hover {
+            background-color: #059669;
+        }
+        /* Tanda Tangan */
+        .tanda-tangan {
+            margin-top: 40px;
+            float: right;
+            text-align: center;
+            width: 200px;
+        }
+        .space-ttd {
+            height: 80px;
+        }
+        .clear {
+            clear: both;
+        }
+        /* Footer/Note */
+        .footer-note {
+            margin-top: 50px;
+            font-size: 12px;
+            color: #888;
+            border-top: 1px solid #e2e8f0;
+            padding-top: 15px;
+            text-align: center;
+        }
+        /* Print Setup */
+        @media print {
+            body { background-color: #fff; padding: 0; }
+            .container { box-shadow: none; padding: 0; }
+            .btn-konfirmasi { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    
+    <div class="kop-surat">
+        <div class="logo-placeholder">
+            LOGO<br>USAHA
+        </div>
+        <div class="info-perusahaan">
+            <h2>PT KREASI MUDA NUSANTARA</h2>
+            <p>Jl. Teknokrat No. 45, Blok C, Jakarta Selatan</p>
+            <p>Email: info@kreasimuda.com | Telp: (021) 555-1234</p>
+            <p>Website: www.kreasimuda.com</p>
+        </div>
+    </div>
+
+    <div class="detail-surat">
+        <div class="Nomor-tanggal">
+            <p><strong>Nomor:</strong> 124/KMN/PNW/VII/2026</p>
+            <p><strong>Hal:</strong> Penawaran Kerja Sama dan Penyediaan Produk</p>
+            <p><strong>Lampiran:</strong> 1 Berkas Brosur</p>
+        </div>
+        <div class="tanggal" style="text-align: right;">
+            <p>Jakarta, 2 Juli 2026</p>
+        </div>
+    </div>
+
+    <div class="tujuan">
+        <p>Kepada Yth,</p>
+        <p><strong>Bapak/Ibu Pimpinan Management</strong></p>
+        <p>PT Sukses Bersama Sejahtera</p>
+        <p>Di Tempat</p>
+    </div>
+
+    <div class="isi-surat">
+        <p>Dengan hormat,</p>
+        <p>Sehubungan dengan informasi yang kami dapatkan mengenai rencana pengembangan operasional di perusahaan Bapak/Ibu, kami dari <strong>PT Kreasi Muda Nusantara</strong> bermaksud untuk memperkenalkan diri dan menawarkan solusi produk terbaik kami untuk mendukung produktivitas bisnis Anda.</p>
+        
+        <p>Kami adalah perusahaan yang bergerak di bidang penyediaan perangkat dan sistem manajemen kualitas premium yang telah dipercaya oleh lebih dari 100 perusahaan di Indonesia. Berikut adalah rincian produk spesial yang kami tawarkan:</p>
+
+        <h3>Daftar Harga & Spesifikasi Produk</h3>
+        <table class="tabel-produk">
+            <thead>
+                <tr>
+                    <th>No</th>
+                    <th>Nama Produk / Jasa</th>
+                    <th>Spesifikasi Singkat</th>
+                    <th>Harga Satuan (Rp)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Paket Smart System V.2</td>
+                    <td>Sistem monitoring otomatis, kapasitas penyimpanan cloud 1TB</td>
+                    <td>Rp 7.500.000</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Premium Snack Box Premium</td>
+                    <td>Paket katering higienis untuk rapat/event eksklusif (per box)</td>
+                    <td>Rp 35.000</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Layanan Maintenance Tahunan</td>
+                    <td>Garansi perbaikan 24/7, kunjungan rutin 1 bulan sekali</td>
+                    <td>Rp 2.500.000</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3>Ketentuan Khusus & Keuntungan</h3>
+        <ul>
+            <li><strong>Diskon Khusus:</strong> Dapatkan potongan harga sebesar 10% untuk pemesanan pertama sebelum tanggal 15 Juli 2026.</li>
+            <li><strong>Gratis Ongkir:</strong> Pengiriman gratis untuk wilayah JABODETABEK.</li>
+            <li><strong>Sistem Pembayaran:</strong> Fleksibel, dapat diangsur 2x (DP 50% di awal, pelunasan pasca instalasi/pengiriman).</li>
+        </ul>
+
+        <p>Besar harapan kami agar penawaran ini dapat berlanjut ke dalam sebuah jalinan kerja sama yang saling menguntungkan. Jika Bapak/Ibu membutuhkan presentasi lebih lanjut atau sampel produk, silakan hubungi tim kami dengan menekan tombol di bawah ini.</p>
+    </div>
+
+    <div class="cta-container">
+        <a href="https://wa.me/628123456789" class="btn-konfirmasi" target="_blank">Hubungi Kami via WhatsApp</a>
+    </div>
+
+    <div class="isi-surat">
+        <p>Demikian surat penawaran ini kami sampaikan. Atas perhatian dan kesempatan yang Bapak/Ibu berikan, kami ucapkan terima kasih.</p>
+    </div>
+
+    <div class="tanda-tangan">
+        <p>Hormat Kami,</p>
+        <p><strong>PT Kreasi Muda Nusantara</strong></p>
+        <div class="space-ttd"></div>
+        <p><u><strong>Reza Ananta</strong></u><br><span style="color: #666; font-size: 13px;">Manajer Pemasaran</span></p>
+    </div>
+    <div class="clear"></div>
+
+    <div class="footer-note">
+        <p>Surat ini digenerate secara resmi oleh sistem internal PT Kreasi Muda Nusantara. <br> Silakan cetak (Ctrl+P) jika memerlukan hardcopy resmi.</p>
+    </div>
+
+</div>
+
+</body>
+</html>
